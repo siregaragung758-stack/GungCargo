@@ -4,7 +4,7 @@
    CargoTrace SPA — vanilla JS + Fetch, Leaflet, Chart.js
    ===================================================================== */
 
-const API = '/api';
+const API = '/index.php/api';
 const LS_TOKEN = 'ct_token';
 const LS_USER = 'ct_user';
 
